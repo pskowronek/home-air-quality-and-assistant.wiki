@@ -1,5 +1,4 @@
-
-# Waveshare 3.5" LCD HUT for Raspberry Pi
+### Abstract
 
 This [LCD](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)) is pretty common all around. It is relatively cheap and of decent quality.
 However it doesn't support brightness (backlight) control. Below you will find how I hacked my way to retrofit this functionality into my LCD.
