@@ -58,6 +58,6 @@ If you succeeded, then in the console you can run:
 
 ### Auto-adjust to ambient light
 
-To automatically dim the LCD in function of ambient light I used I2C module TSL2561 and this script to nicely control the backlight (with theater dimming effect): [brightness.sh](https://github.com/pskowronek/home-air-quality-and-assistant/blob/master/brightness.sh). The scripts also can be signaled with HUP & CONT to temporarily increase brightness instantaneously (it will return to automatic control after ~60seconds or when CONT is sent).
+To automatically dim the LCD in function of ambient light I used I2C module TSL2561 and this script to nicely control the backlight (with theater dimming effect): [brightness.sh](https://github.com/pskowronek/home-air-quality-and-assistant/blob/master/brightness.sh). The script can also be signaled with HUP to temporarily increase brightness instantaneously (it will return to automatic mode after ~60seconds or when CONT is sent) - useful for the voice assistant when invocation word is heard.
 
 
