@@ -40,7 +40,7 @@ So, please think twice or more before you decide to make any changes that will v
 
 - see schematic [here](Schemes#detailed-scheme)
 - the list of electronic elements:
-  - optocoupler, like [2N24](https://www.vishay.com/docs/83725/4n25.pdf)
+  - optocoupler, like [4N25](https://www.vishay.com/docs/83725/4n25.pdf)
   - NPN transistor, for example 2N2222
   - resistors: 10ohm, 100ohm, 220ohm
 - you can use this [Prototype board for RPi Zero](https://botland.com.pl/en/raspberry-pi-hat-extenders-findings/11714-breakout-pi-zero-prototype-board-for-raspberry-pi-zero-7426787870132.html) to solder this module together.
