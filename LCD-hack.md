@@ -28,6 +28,8 @@ version looks the same as mine, if not check above links - maybe they will more 
 - remove bits of blue film to have good soldering points
 - you have to solder a bridge for decoding circuits as they used the same 3.3V as for LEDs  
 - solder two wires as illustrated below - will use them to control (PWM) the brightness
+- don't close these two wires (!) as it will supply 5V to LEDs, this won't be healthy for them. If you want to test before going further either use multimeter or close them thru a resistor (you need to drop at least 1.5V @ 70-100mA so calculate its resistency).
+
 
 [[res/lcd/01.jpg]]
 [[res/lcd/02.jpg]]
@@ -35,11 +37,10 @@ version looks the same as mine, if not check above links - maybe they will more 
 [[res/lcd/04.jpg]]
 [[res/lcd/05.jpg]]
 
-Don't close these two wires - it will supply 5V to LEDs, it won't be healthy for them. You want to test before going further either use multimeter or close it thru a resistor (you need to drop at least 1.5V @ 70-100mA so calculate its resistency).
 
 ### Prepare brightness module
 
-- see schematic [here](Schemes)
+- see schematic [here](Schemes#detailed-scheme)
 - the list of electronic elements:
   - optocoupler, like [2N24](https://www.vishay.com/docs/83725/4n25.pdf)
   - NPN transistor, for example 2N2222
