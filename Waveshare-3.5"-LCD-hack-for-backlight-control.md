@@ -1,8 +1,8 @@
 ### Abstract
 
-This [LCD](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)) is pretty common all around. It is relatively cheap and of decent quality.
+This [Waveshare 3.5" LCD](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)) is pretty common all around. It is relatively cheap and of decent quality.
 However it doesn't support brightness (backlight) control. Below you will find how I hacked my way to retrofit this functionality into my LCD.
-Mind that this LCD internally can differ a lot between batches, model years or weather this LCD is counterfeited or not.
+Mind that this LCD internally can differ a lot between batches, model years or whether a LCD is counterfeited or not.
 
 Before I started doing it my way I dug thru "internets" and found that the following instructions were helpful, but my LCD model was different:
 - [Adding brightness control for cheap LCD](https://www.raspberrypi.org/forums/viewtopic.php?t=149887)

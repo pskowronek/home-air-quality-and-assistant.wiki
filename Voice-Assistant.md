@@ -3,7 +3,7 @@
 The idea was to use open-source voice recognition software that is able to run offline. I found [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) very promising. Raspberry Pi Zero CPU is not so powerful and AFAIK it has only one core, so I decided to use very [simple acoustic model](https://packages.debian.org/jessie/sound/pocketsphinx-hmm-en-hub4wsj) (HMM) and generate custom LM & Dict using [lmtool online tool](http://www.speech.cs.cmu.edu/tools/lmtool-new.html) for only number of words.
 
 Thanks to all that voice recognition and pulseaudio use <20% of RPi CPU (10% of 512M RAM). The recognition isn't perfect:
-- there are lots of false positives for wake word
+- there might be lots of false positives for wake word (some tweaking of thresholds is required in invocation.list)
 - I'm physically incapable of saying 'forecast' in a way it could understand
   - but this can be due to miserable quality of my USB sound card (see hardware details below)
 
@@ -29,5 +29,5 @@ You must get a USB soundcard that has microphone input and audio output. You may
 
 For output I used a tiny 0.1W 8ohm speaker (MG15) - but since the stereo output from soundcard is too weak, you need to use an amp module (like this [one](https://botland.com.pl/en/mp3-wav-oog-midi/6641-amplifier-audio-stereo-2x3w-5v-arduino-bascom-avr-green.html), take 5V from either USB or from RPi, ideally if this voltage was regulated and filtered).
 
-When you have it connected to RPi, open sound preferences UI and adjust the volume and mike gain. The settings should persist after reboots.
+When you have them connected to RPi, open sound preferences UI and adjust the volume and mike gain. The settings should persist after reboots.
 
