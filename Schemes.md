@@ -8,4 +8,3 @@
 
 [[res/scheme.jpg]]
 
-Ooops, I see typo - 2N25 -> 4N25 :)
