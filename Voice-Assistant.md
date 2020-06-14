@@ -19,21 +19,15 @@ You can adjust the words and commands by editing the following files:
 
 *) Both files will be concatenated together and sent to lmtool to generate lm & dict. Make sure to write those sentences in UPPER case (don't ask me why, I dunno).
 
-# Writing scripts for command
+# Writing scripts for a command
 
-Take a look in this [folder](https://github.com/pskowronek/home-air-quality-and-assistant/tree/master/assistant/scripts) - pick one of cmd_* as an example and write your own. Mind that those commands are executed in blocking mode (assistant waits until they end up, this is to let the script to decide when to hand over the control to assistant). Use & to go into background if you need and know what you're doing.
+Take a look in this [folder](https://github.com/pskowronek/home-air-quality-and-assistant/tree/master/assistant/scripts) - pick one of cmd_*.sh as an example and write your own. Mind that those commands are executed in blocking mode (assistant waits until they end up, this is to let the script to decide when to hand over the control to assistant). Use & to go into background if you need and know what you're doing.
 
 # Hardware
 
-You must get a USB soundcard that has microphone input and audio output. You may also try to use tiny USB microphones and a separate USB audio output (this can be a good idea btw, see below). The thing is that the cheapest USB soundcards introduce a lot of noise especially when mike is on - and even [upgrading](http://leeds49.co.uk/2013/12/13/usb-3d-sound-card-fix/) them with capacitors won't help that much (at least it didn't work for me, noise is being heard in speaker and on recording when mike is on). 
+You must get a USB soundcard that has microphone input and audio output. You may also try to use tiny USB microphones and a separate USB audio output (this can be a good idea btw - read on). The thing is that the cheapest USB soundcards introduce a lot of noise especially when mike is on - and even [upgrading](http://leeds49.co.uk/2013/12/13/usb-3d-sound-card-fix/) them with capacitors won't help that much (at least it didn't work for me, noise is being heard in speaker and on recording when mike is on). 
 
 For output I used a tiny 0.1W 8ohm speaker (MG15) - but since the stereo output from soundcard is too weak, you need to use an amp module (like this [one](https://botland.com.pl/en/mp3-wav-oog-midi/6641-amplifier-audio-stereo-2x3w-5v-arduino-bascom-avr-green.html), take 5V from either USB or from RPi, ideally if this voltage was regulated and filtered).
 
 When you have it connected to RPi, open sound preferences UI and adjust the volume and mike gain. The settings should persist after reboots.
-
-
-
-
-
-
 
