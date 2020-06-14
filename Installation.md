@@ -3,8 +3,8 @@
 - find the IP of RPi by scanning your local network or take a look at your router to find a new device connected to your network
 - SSH to your raspberry: ```ssh pi@10.20.30.40```
 - Reconfigure your RPi to:
-  - boot into Desktop mode with a default user - follow [this](https://itsfoss.com/raspberry-pi-gui-boot/) instructions
-  - enable I2C - follow [this](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c) instructions
+  - boot into Desktop mode with a default user - follow [these](https://itsfoss.com/raspberry-pi-gui-boot/) instructions
+  - enable I2C - follow [these](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c) instructions
 - install git: ```sudo apt install git```
 - being in home directory issue the following command to fetch this project: ```git clone https://github.com/pskowronek/home-air-quality-and-assistant.git```
 - go to the project directory: ```cd ~/home-air-quality-and-assistant``` and run the installer: ```./install.sh``` - this should hopefully walk you thru to install everything you need
