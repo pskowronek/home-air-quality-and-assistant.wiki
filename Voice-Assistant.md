@@ -5,7 +5,7 @@ The idea was to use open-source voice recognition software that is able to run o
 Thanks to all that voice recognition and pulseaudio use <20% of RPi CPU (10% of 512M RAM). The recognition isn't perfect:
 - there are lots of false positives for wake word
 - I'm physically incapable of saying 'forecast' in a way it could understand
-  - but this can be due to miserable quality of my USB sound card
+  - but this can be due to miserable quality of my USB sound card (see hardware details below)
 
 An installation [script](https://github.com/pskowronek/home-air-quality-and-assistant/blob/master/assistant/install.sh) is provided to automate the setup, download acoustic model, build LM & DICT files.
 
