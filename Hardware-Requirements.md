@@ -1,0 +1,12 @@
+- [Raspberry Pi Zero w/ WiFi](https://botland.com.pl/en/modules-and-kits-raspberry-pi-is-zero/9749-raspberry-pi-zero-wh-512mb-ram-wifi-bt41-with-connectors.html) or similar
+- [PMS7003](https://botland.com.pl/en/sensors-clean-air/10924-dust-air-clean-sensor-pms7003-33v-uart.html?search_query=PMS7003&results=6) or PMS5003ST sensors (the latter one is able to sense formaldehyde, temperature & humidity)
+- [Waveshare 3.5" inch display for Raspberry Pi](https://botland.com.pl/en/displays-raspberry-pi/4479-touch-screen-a-resistive-lcd-35-320x480px-gpio-for-raspberry-pi-432bzero-waveshare-9904.html)
+- [Hub USB hat](https://botland.com.pl/en/raspberry-pi-hat-extenders-findings/8870-hub-usb-hat-4-port-hub-for-raspberry-pi-4b3b3bzero-waveshare-12694.html)
+- [Prototype board for RPi Zero](https://botland.com.pl/en/raspberry-pi-hat-extenders-findings/11714-breakout-pi-zero-prototype-board-for-raspberry-pi-zero-7426787870132.html)
+- TSL2561 (GY-2561) I2C light sensor to control the brightness thru GPIO PWM output via optocoupler and NPN transistor (see [wiki](https://github.com/pskowronek/home-air-quality-and-assistant/wiki))
+- mini USB soundcard - try to find not the cheapest one, but rather a good quality one that has a good microphone signal (no noise etc, read some DIY reviews)
+- a mini microphone of decent quality
+- a mini speaker (like MG15 0.1W 8ohm) plus amp [module](https://botland.com.pl/en/mp3-wav-oog-midi/6641-amplifier-audio-stereo-2x3w-5v-arduino-bascom-avr-green.html)
+- 16GB SD card (as fast as possible due to voice assistant and its responsiveness)
+- optionally RTC module (like TINY RTC DS1307 running on I2C)
+- a [fan](https://botland.com.pl/en/fans/15056-fan-5v-30x30x10-mm-for-raspberry-pi-case.html) to cool down PMS5003ST laying close to LCD display, so it can read a real temperature (connected the fan to 3V so it is quiet and still does the job)
