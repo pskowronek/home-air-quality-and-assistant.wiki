@@ -1,0 +1,19 @@
+- install [Raspbian Buster](https://www.raspberrypi.org/downloads/) on SD card using [this](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) instruction
+- enable and configure WiFi before you start the system - more [here](https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet)
+- find the IP of RPi by scanning your local network or take a look at your router to find a new device connected to your network
+- SSH to your raspberry: ```ssh pi@10.20.30.40```
+- install git: ```sudo apt install git```
+- being in home directory issue the following command to fetch this project: ```git clone https://github.com/pskowronek/home-air-quality-and-assistant.git```
+- go to the project directory: ```cd ~/home-air-quality-and-assistant``` and run the installer: ```./install.sh``` - this should hopefully walk you thru to install everything you need
+  - if it fails then please try to analyze any error statements and follow instructions if provided
+  - use Raspbian Buster. If you have Stretch then consider upgrading to Buster (quite good instructions are [here](http://baddotrobot.com/blog/2019/08/29/upgrade-raspian-stretch-to-buster/))
+  - before you report a bug, try to google it first :)
+- the installer above should ask you whether you want to register 3 services: visualizer, brightness, assistant (all of them are optional, for instance you can have the assistant without the other two).
+This will let those services to be automatically run when Raspberry boots up (more details [here](https://www.raspberrypi.org/documentation/linux/usage/systemd.md))
+  - verify if any given service works by invoking the following command(s):
+    - ```sudo systemctl start visualizer.service```
+    - ```sudo systemctl start brightness.service```
+    - ```sudo systemctl start assistant.service```
+  - reboot the device to verify if it works as expacted
+  - logs can be observed by tracing /var/log/syslog: ```sudo tail -f /var/log/syslog```
+- follow [wiki](https://github.com/pskowronek/home-air-quality-and-assistant/wiki) instruction how to connect all the things together (some soldering might be required)
