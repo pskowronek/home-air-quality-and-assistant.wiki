@@ -19,4 +19,4 @@ This will let those services to be automatically run when Raspberry boots up (mo
     - ```sudo systemctl start assistant.service```
   - reboot the device to verify if it works as expacted
   - logs can be observed by tracing /var/log/syslog: ```sudo tail -f /var/log/syslog```
-- follow [wiki](https://github.com/pskowronek/home-air-quality-and-assistant/wiki) instruction how to connect all the things together (some soldering might be required)
+- follow these [schemes](Schemes) how to connect all the things together (some soldering might be required)
