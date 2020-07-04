@@ -4,8 +4,7 @@ The idea was to use open-source voice recognition software that is able to run o
 
 Thanks to all that voice recognition and pulseaudio use <20% of RPi CPU (10% of 512M RAM). The recognition isn't perfect:
 - there might be lots of false positives for wake word (some tweaking of thresholds is required in invocation.list)
-- I'm physically incapable of saying 'forecast' in a way it could understand
-  - but this can be due to miserable quality of my USB sound card (see hardware details below)
+- I'm physically incapable of saying 'Hey Cybill' in a way it could understand
 
 An installation [script](https://github.com/pskowronek/home-air-quality-and-assistant/blob/master/assistant/install.sh) is provided to automate the setup, download acoustic model, build LM & DICT files.
 
@@ -25,9 +24,14 @@ Take a look in this [folder](https://github.com/pskowronek/home-air-quality-and-
 
 ### Hardware
 
-You must get a USB soundcard that has microphone input and audio output. You may also try to use tiny USB microphones and a separate USB audio output (this can be a good idea btw - read on). The thing is that the cheapest USB soundcards introduce a lot of noise especially when mike is on - and even [upgrading](http://leeds49.co.uk/2013/12/13/usb-3d-sound-card-fix/) them with capacitors won't help that much (at least it didn't work for me, noise is being heard in speaker and on recording when mike is on). 
+You must get a USB soundcard that has microphone input and audio output. You may also try to use tiny USB microphones and a separate USB audio output (this can be a good idea btw - read on). The thing is that some cheapest USB soundcards introduce a lot of noise especially when mike is on - and even [upgrading](http://leeds49.co.uk/2013/12/13/usb-3d-sound-card-fix/) them with capacitors won't help that much (at least it didn't work for me, noise is being heard in speaker and on recording when mike is on). 
+So, I order another one with good reviews and it is much much better - no noise, the mike's gain is great, it is something like this:
+
+[[res/soundcard-usb.jpg]]
 
 For output I used a tiny 0.1W 8ohm speaker (MG15) - but since the stereo output from soundcard is too weak, you need to use an amp module (like this [one](https://botland.com.pl/en/mp3-wav-oog-midi/6641-amplifier-audio-stereo-2x3w-5v-arduino-bascom-avr-green.html), take 5V from either USB or from RPi, ideally if this voltage was regulated and filtered).
 
-When you have them connected to RPi, open sound preferences UI and adjust the volume and mike gain. The settings should persist after reboots.
+When you have them connected to RPi, open sound preferences UI (or console one - for example [alxamixer](https://en.wikipedia.org/wiki/Alsamixer)) and adjust the volume and mike gain.
+The mike's gain must not be too high to avoid clipping for louder sounds and PocketSphinx will have problems understanding words.
+The volume settings should persist after reboots.
 
