@@ -25,7 +25,8 @@ Take a look in this [folder](https://github.com/pskowronek/home-air-quality-and-
 ### Hardware
 
 You must get a USB soundcard that has microphone input and audio output. You may also try to use tiny USB microphones and a separate USB audio output (this can be a good idea btw - read on). The thing is that some cheapest USB soundcards introduce a lot of noise especially when mike is on - and even [upgrading](http://leeds49.co.uk/2013/12/13/usb-3d-sound-card-fix/) them with capacitors won't help that much (at least it didn't work for me, noise is being heard in speaker and on recording when mike is on). 
-So, I order another one with good reviews and it is much much better - no noise, the mike's gain is great, it is something like this:
+
+So, I ordered another one but with good reviews and it is much much better - no noise, the mike's gain is great, it is something like this:
 
 [[res/soundcard-usb.jpg]]
 
