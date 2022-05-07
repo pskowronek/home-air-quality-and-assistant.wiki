@@ -1,10 +1,16 @@
-- install [Raspbian Buster](https://www.raspberrypi.org/downloads/) on SD card using [this](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) instruction
+- install [Raspberry Pi OS Bullseye](https://www.raspberrypi.org/downloads/) Raspbian Buster on SD card using [this](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) instruction
 - enable and configure WiFi before you start the system - more [here](https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet)
+- set user name and its password ([since](https://arstechnica.com/gadgets/2022/04/raspberry-pi-os-axes-longstanding-default-user-account-in-the-name-of-security/) April 2022), check this [instruction](https://www.raspberrypi.com/news/raspberry-pi-bullseye-update-april-2022/) how to do it without [Raspberry PI Imager](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/)
+- to have a proper access to UART for PM sensor, remove from /boot/cmdline.txt the following fragment `console=serial0,115200` 
+- now boot your RPi from sdcard
 - find the IP of RPi by scanning your local network or take a look at your router to find a new device connected to your network
 - SSH to your raspberry: ```ssh pi@10.20.30.40```
 - Reconfigure your RPi to:
   - boot into Desktop mode with a default user - follow [these](https://itsfoss.com/raspberry-pi-gui-boot/) instructions
   - enable I2C - follow [these](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c) instructions
+  - turn off screen blanking, see [this](https://pimylifeup.com/raspberry-pi-disable-screen-blanking/) and a comment in [this](https://www.radishlogic.com/raspberry-pi/how-to-disable-screen-sleep-in-raspberry-pi/)
+  - reconfigure Alsa to use USB sound card by default - edit `/usr/share/alsa/alsa.conf` and set `defaults.ctl.card` and `defaults.pcm.card` to number returned from `aplay -l` for your chosen soundcard
+  - update speaker volume and microphone by using `alsamixer`
 - install git: ```sudo apt install git```
 - being in home directory issue the following command to fetch this project: ```git clone https://github.com/pskowronek/home-air-quality-and-assistant.git```
 - go to the project directory: ```cd ~/home-air-quality-and-assistant``` and run the installer: ```./install.sh``` - this should hopefully walk you thru to install everything you need
@@ -17,6 +23,6 @@ This will let those services to be automatically run when Raspberry boots up (mo
     - ```sudo systemctl start visualizer.service```
     - ```sudo systemctl start brightness.service```
     - ```sudo systemctl start assistant.service```
-  - reboot the device to verify if it works as expacted
+  - reboot the device to verify if it works as expected
   - logs can be observed by tracing /var/log/syslog: ```sudo tail -f /var/log/syslog```
 - follow these [schemes](Schemes) how to connect all the things together (some soldering might be required)
