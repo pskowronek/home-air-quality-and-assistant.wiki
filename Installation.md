@@ -13,7 +13,6 @@
   - turn off screen blanking, see [this](https://pimylifeup.com/raspberry-pi-disable-screen-blanking/) and a comment in [this](https://www.radishlogic.com/raspberry-pi/how-to-disable-screen-sleep-in-raspberry-pi/)
   - reconfigure Alsa to use USB sound card by default - edit `/usr/share/alsa/alsa.conf` and set `defaults.ctl.card` and `defaults.pcm.card` to number returned from `aplay -l` for your chosen soundcard (more details [here](http://jheyman.github.io/blog/pages/RaspberryPiTipsAndTricks/#set-usb-sound-card-as-alsa-default)).
   - update speaker volume and microphone by using `alsamixer`
-  - if you have RTC, the see [this](https://www.digikey.com/en/maker/projects/adding-a-real-time-clock-to-raspberry-pi/1d500968ed044a6792497a63d0d7c018)
 - install git: ```sudo apt install git```
 - being in home directory issue the following command to fetch this project: ```git clone https://github.com/pskowronek/home-air-quality-and-assistant.git```
 - go to the project directory: ```cd ~/home-air-quality-and-assistant``` and run the installer: ```./install.sh``` - this should hopefully walk you thru to install everything you need
