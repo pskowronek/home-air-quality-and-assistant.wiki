@@ -7,7 +7,7 @@
 - SSH to your raspberry: ```ssh pi@10.20.30.40```
 - Reconfigure your RPi to:
   - configure you Waveshare display and touch input - for 3.5inch Type A the instructions are [here](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)#Install_the_touch_driver)
-    - if you experience problems running X on LCD, then you may try this 
+    - if you experience problems running X on LCD, then you may try [this](https://forums.raspberrypi.com/viewtopic.php?t=139748#p926818)
   - boot into Desktop mode with a default user - follow [these](https://itsfoss.com/raspberry-pi-gui-boot/) instructions
   - enable I2C - follow [these](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c) instructions
   - turn off screen blanking, see [this](https://pimylifeup.com/raspberry-pi-disable-screen-blanking/) and a comment in [this](https://www.radishlogic.com/raspberry-pi/how-to-disable-screen-sleep-in-raspberry-pi/)
