@@ -10,4 +10,4 @@
 - a mini speaker (like MG15 0.1W 8ohm) plus amp [module](https://botland.com.pl/en/mp3-wav-oog-midi/6641-amplifier-audio-stereo-2x3w-5v-arduino-bascom-avr-green.html)
 - 16GB SD card (as fast as possible due to voice assistant and its responsiveness)
 - optionally RTC module (like TINY RTC DS1307 running on I2C)
-- a [fan](https://botland.com.pl/en/fans/15056-fan-5v-30x30x10-mm-for-raspberry-pi-case.html) to cool PMS5003ST laying close to LCD display, so it can read a real temperature (connected the fan to 3V so it is quiet and still does the job)
+- a [fan](https://botland.com.pl/en/fans/15056-fan-5v-30x30x10-mm-for-raspberry-pi-case.html) to cool PMS5003ST laying close to kinda warmish LCD display, so it can read a real temperature (connected the fan to 3V so it is quiet and still does the job)
